@@ -24,3 +24,5 @@ A Chrome extension that replaces car prices on av.by / cars.av.by with USD value
 4. Enable Developer mode
 5. Click **Load unpacked**
 6. Select the folder with the files
+
+![Скриншот](./screen_avby.png)
