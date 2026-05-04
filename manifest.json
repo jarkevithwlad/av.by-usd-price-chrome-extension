@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "AVBY Price Replace to USD",
+  "version": "2.0.0",
+  "description": "Заменяет цены BYN на USD на av.by и cars.av.by",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://av.by/*",
+        "https://*.av.by/*",
+        "https://cars.av.by/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
